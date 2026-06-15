@@ -11,7 +11,7 @@ This project demonstrates how to deploy and secure a Linux web server on AWS usi
 - Security Groups
 - Amazon Linux 2023
 
-## Architecture
+# Architecture
 
 User → Internet → EC2 Instance → Apache Web Server
 
